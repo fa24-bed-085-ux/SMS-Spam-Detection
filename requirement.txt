@@ -1,4 +1,5 @@
 streamlit==1.67.0
-sklearn==1.6.1
-pandas
+scikit-learn==1.6.1
 numpy
+pandas
+scipy
